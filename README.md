@@ -8,9 +8,6 @@
 **Turning data into insights, and ideas into working solutions.**
 
 <p>
-  <a href="https://github.com/0neal264">
-    <img src="https://img.shields.io/badge/GitHub-0neal264-181717?style=for-the-badge&logo=github" />
-  </a>
   <a href="https://linkedin.com/in/0neal-okutu21">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
