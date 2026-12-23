@@ -1,82 +1,201 @@
-# Hi, I'm O'Neal 👋
 
-🎓 **BSc Data Science student at the IT University of Copenhagen (ITU)**
+<div align="center">
 
-I'm interested in building practical data-driven solutions — from extracting insights from large datasets to developing machine learning models and interactive visualisations.
+# Hey, I'm O'Neal Okutu 👋
 
-I enjoy working at the intersection of **data science, analytics, machine learning and engineering**, turning complex data into something meaningful and useful.
+### Data Science · Artificial Intelligence · Data Engineering
+
+**Turning data into insights, and ideas into working solutions.**
+
+<p>
+  <a href="https://github.com/0neal264">
+    <img src="https://img.shields.io/badge/GitHub-0neal264-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/0neal-okutu21">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Data Science student at the **IT University of Copenhagen**, interested in building practical solutions at the intersection of data science, AI and software engineering.
+
+I enjoy taking projects from an initial idea to a working application, whether that means processing millions of records, developing machine learning models, building AI-powered tools or creating interactive analytical dashboards.
+
+My interests include:
+
+- Artificial Intelligence and Machine Learning
+- Data Engineering and Distributed Computing
+- Natural Language Processing
+- Data Analytics and Visualisation
+- MLOps and Cloud Deployment
+
+I believe the most interesting part of data science is making complex technology useful in the real world.
 
 ---
 
 ## 🚀 Featured Projects
 
-A selection of projects where I've applied data science to real-world problems.
+A selection of things I've built, explored and deployed.
 
-### ⚽ Football Data Intelligence Pipeline
-An end-to-end football analytics project using real football event data. Focused on building a data pipeline to transform raw match events into structured, meaningful insights.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Focus:** Data engineering · Football analytics · Python · Data processing
+### 🤖 DocuMind
+**AI Document Intelligence Platform**
 
-### 📊 Garmin: A Year of Motion
-An interactive Tableau dashboard analysing 22 months of personal fitness data, exploring trends across heart rate zones, swimming efficiency (SWOLF), power zones, cadence and pace.
+An AI-powered platform that processes PDF documents, extracts structured information and provides evidence-backed document insights.
 
-**Focus:** Tableau · Data visualisation · Exploratory data analysis · Data storytelling
+**Tech:** Python · Gemini API · Streamlit · Pydantic
 
-### 🌍 Cross-lingual Named Entity Recognition
-An NLP project exploring named entity recognition across languages using multilingual transformer models.
+[🔗 Live Application](https://ai-document-intelligence-platform-documind.streamlit.app/) · [📂 Source Code](https://github.com/0neal264/AI-Document-Intelligence-Platform)
 
-**Focus:** NLP · Hugging Face · XLM-R · mBERT
+</td>
+<td width="50%" valign="top">
 
-### 🏥 Medical Image Classification
-A deep learning project applying computer vision techniques to classify medical images.
+### 📈 MarketPulse
+**Financial Analytics Dashboard**
 
-**Focus:** PyTorch · CNNs · Image classification · Deep learning
+An interactive financial analytics application exploring stock performance, portfolio risk, market benchmarks and technical indicators.
 
-### 📈 Large-Scale Data Analysis
-Analysed approximately 6.7 million Yelp reviews using distributed data processing and Spark SQL to explore patterns in large-scale review data.
+**Tech:** Python · Pandas · NumPy · Plotly · Streamlit
 
-**Focus:** PySpark · Spark SQL · Databricks · Big data analytics
+[🔗 Live Application](https://marketpulse-stock-dashboard.streamlit.app/) · [📂 Source Code](https://github.com/0neal264/marketpulse-stock-dashboard)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ⚽ Football Data Intelligence
+**Football Analytics & Data Quality**
+
+An analytical application focused on football data quality, anomaly detection and transforming raw data into meaningful insights.
+
+**Tech:** Python · Data Processing · Streamlit
+
+[🔗 Live Application](https://football-data-reality.streamlit.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ MLOps Vial Classifier
+**End-to-End Machine Learning Pipeline**
+
+A machine learning project covering model training, validation, experiment tracking, artifact management and cloud-based deployment.
+
+**Tech:** PyTorch · MLflow · DVC · Docker · Dagger · Azure · GitHub Actions
+
+[📂 Source Code](https://github.com/0neal264/itu-mlops-project) · [🌐 Deployed API](https://mlops-itu-jtk.lemonbeach-ed2a2538.norwayeast.azurecontainerapps.io)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Technical Skills
+## 🔬 Other Projects & Research
 
-| Area | Technologies |
-|---|---|
-| Programming | Python, SQL, Go |
-| Data Analysis | Pandas, NumPy, PySpark |
-| Machine Learning | Scikit-learn, PyTorch |
-| NLP & AI | Hugging Face, Transformers, Cross-lingual NLP |
-| Visualisation | Tableau, Power BI, Matplotlib |
-| Data Engineering | Spark SQL, Databricks |
-| MLOps & Tools | Git, GitHub, Docker, MLflow |
+| Project | Description | Technologies |
+|---|---|---|
+| Garmin: A Year of Motion | Interactive analysis of 22 months of fitness activity data | Tableau, Data Visualisation |
+| Cross-lingual NER | Multilingual named entity recognition using transformer models | Hugging Face, XLM-R, mBERT |
+| Medical Image Classification | Computer vision for skin lesion classification | PyTorch, CNNs, OpenCV |
+| Large-Scale Yelp Analysis | Analysis of approximately 6.7 million reviews | PySpark, Spark SQL, Databricks |
+
+**Explore:** [Garmin Dashboard](https://juliao867.github.io/data-visualization-garmin/)
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages & Data
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+</p>
+
+### AI & Machine Learning
+<p>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+</p>
+
+### Data Engineering & Cloud
+<p>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
+
+### Analytics & Visualisation
+<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+</p>
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=0neal264&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0neal264&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=0neal264&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
 
 ## 🎓 Education
 
 **BSc Data Science**  
 IT University of Copenhagen (ITU)  
-2023–2027 (expected)
+2023 – 2027 (Expected)
 
-Relevant areas of study:
-- Machine Learning and Deep Learning
-- Natural Language Processing
-- Statistical Analysis and Probability
-- Data Visualisation
-- Data Science in Production
-- Data Management and Engineering
-- Security & Privacy
+---
 
-## 🔭 Currently Exploring
+## 🌱 Currently Exploring
 
-- Building and deploying machine learning systems.
-- Low-resource NLP and multilingual language models.
-- Data engineering and scalable analytics.
-- Connecting data insights with practical business decisions.
+- Building reliable AI-powered applications.
+- Deploying and monitoring machine learning systems.
+- Scalable data pipelines and cloud infrastructure.
+- Applying AI and analytics to practical business problems.
+
+---
 
 ## 🤝 Let's Connect
 
-I'm always interested in interesting data projects, opportunities to learn and collaborations around data science, analytics and AI.
+I'm always interested in connecting with people working in data science, AI, analytics and technology.
 
-Feel free to explore my repositories or get in touch!
+Whether it's an interesting project, a collaboration or an opportunity to learn something new, feel free to reach out.
 
-**⭐ If you find something interesting, consider leaving a star!**
+<div align="center">
+
+<a href="https://linkedin.com/in/0neal-okutu21">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:oneal.pa.okutu@outlook.com">
+  <img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+**Thanks for stopping by! ⭐**
+
+</div>
